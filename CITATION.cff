@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Code for: Cluster-Margin Active Learning for Multiclass Bitcoin Address Attribution under Label Scarcity and Class Imbalance"
+authors:
+  - family-names: Marajapov
+    given-names: Zakir
+    orcid: "https://orcid.org/0009-0008-8485-9694"
+  - family-names: Azanov
+    given-names: Nikolay
+  - family-names: Beketova
+    given-names: Aiman
+    orcid: "https://orcid.org/0000-0003-4931-0563"
+license: MIT
