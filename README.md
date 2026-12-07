@@ -8,7 +8,7 @@ The study compares seven strategies for choosing which Bitcoin addresses or addr
 
 ```bash
 pip install -r requirements.txt
-# download the data files into data/ (see data/README.md)
+# download the data files from https://doi.org/10.5281/zenodo.24948812 into data/
 cd code
 python check_numbers.py            # recompute the numbers of the paper from results/ (seconds)
 python run_address.py --strategies random,margin,cluster_margin --seeds 0   # quick re-run, about 20 minutes on 4 cores
@@ -53,4 +53,4 @@ Software: Python 3.10 or newer, LightGBM, scikit-learn, pandas, NumPy, SciPy, py
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Data: CC BY-NC-ND 4.0 with terms of use, see the dataset page ([DATASET LINK]); labels remain subject to the licences of their original sources.
+Code: MIT (see `LICENSE`). Data: CC BY-NC-ND 4.0 with terms of use, see the dataset page (https://doi.org/10.5281/zenodo.24948812); labels remain subject to the licences of their original sources.
